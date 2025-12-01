@@ -1,0 +1,3345 @@
+{
+    "connections": [
+        {
+            "in_id": "{d0c93673-49a4-420c-9c0a-22096b7a4ccc}",
+            "in_index": 0,
+            "out_id": "{6b17fbdb-21b4-46ca-8c5e-4fa56997168b}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{9cf55d41-e558-48e6-b441-01f9abcb5f22}",
+            "in_index": 0,
+            "out_id": "{398e81d5-02b0-4b84-b311-c7d7ca586b26}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{2546bee2-013b-47de-bdaa-32a6d2cb46b7}",
+            "in_index": 0,
+            "out_id": "{c00adbad-7618-48ec-a2c9-640f45005e03}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{1feca95e-e29f-44c1-a877-c189e10fe70a}",
+            "in_index": 0,
+            "out_id": "{9cf55d41-e558-48e6-b441-01f9abcb5f22}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{0d348e02-6608-419a-b3eb-445ca9015e7d}",
+            "in_index": 0,
+            "out_id": "{d0c93673-49a4-420c-9c0a-22096b7a4ccc}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{4ef76fd1-5590-40ef-a38f-00269d2d7cd6}",
+            "in_index": 0,
+            "out_id": "{287fd226-cbff-4859-917d-6c844b3d74ec}",
+            "out_index": 1
+        },
+        {
+            "in_id": "{ba7ba810-a149-4618-9a07-5778d2a3eae8}",
+            "in_index": 0,
+            "out_id": "{888083d3-9fe1-4c88-8470-8bbfc9524b7f}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{dbc4e599-d4b8-4b7d-8294-9597dde93654}",
+            "in_index": 0,
+            "out_id": "{03d26ef1-8ceb-487b-bffc-30088f403e96}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{9fafbd42-dd85-484f-bb5b-863f27bb1b45}",
+            "in_index": 0,
+            "out_id": "{efe1ed25-b6a5-4fdb-b54e-990f1a66a5a4}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{c54300a8-c2a0-4e9b-b0f6-2bdf0b40142b}",
+            "in_index": 0,
+            "out_id": "{f4e6ad99-6f69-4910-b8f2-ddced9c6f86e}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{c00adbad-7618-48ec-a2c9-640f45005e03}",
+            "in_index": 0,
+            "out_id": "{2546bee2-013b-47de-bdaa-32a6d2cb46b7}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{c9ee61fa-bd33-4bf3-8a2c-b2b6b9864736}",
+            "in_index": 0,
+            "out_id": "{3828e94e-83c6-4bee-8512-080115f1b82a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{da6c1876-b5f9-4106-b5b6-8a5552769d2d}",
+            "in_index": 0,
+            "out_id": "{064e46af-4e13-4a1c-b9bc-ba0358379bb3}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{03d26ef1-8ceb-487b-bffc-30088f403e96}",
+            "in_index": 0,
+            "out_id": "{8f84deec-2e35-41d9-b9e0-e6a0009711a5}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{616b3eae-06f3-4dae-93f5-271d3a558cf1}",
+            "in_index": 0,
+            "out_id": "{dbc4e599-d4b8-4b7d-8294-9597dde93654}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{535e3fc2-e352-4670-b940-4f7dd375e229}",
+            "in_index": 0,
+            "out_id": "{f18abdc6-70b4-475e-89db-9c1a59f118a2}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{83aaab15-eddc-49cd-bae0-50906e633096}",
+            "in_index": 0,
+            "out_id": "{de342073-85af-4b39-aaad-54095551107a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{398e81d5-02b0-4b84-b311-c7d7ca586b26}",
+            "in_index": 0,
+            "out_id": "{3828e94e-83c6-4bee-8512-080115f1b82a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{eba40761-67e4-4a38-a587-c7c35c8c2b1f}",
+            "in_index": 0,
+            "out_id": "{9cee5f58-b7ac-4785-bb20-6a6d2f44c4f0}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{5a1499a4-7e59-45f5-bd18-6228e693f488}",
+            "in_index": 0,
+            "out_id": "{a0f1b07f-23df-43d5-854d-be76a6a3e89d}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{20a8682d-f0cd-41cd-b328-87f2fd352021}",
+            "in_index": 0,
+            "out_id": "{c9ee61fa-bd33-4bf3-8a2c-b2b6b9864736}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{8f84deec-2e35-41d9-b9e0-e6a0009711a5}",
+            "in_index": 0,
+            "out_id": "{0d348e02-6608-419a-b3eb-445ca9015e7d}",
+            "out_index": 0
+        },
+        {
+            "converter": {
+                "in": {
+                    "id": "cmd_data",
+                    "name": "CmdData"
+                },
+                "out": {
+                    "id": "flow_data",
+                    "name": "FlowData"
+                }
+            },
+            "in_id": "{03d26ef1-8ceb-487b-bffc-30088f403e96}",
+            "in_index": 1,
+            "out_id": "{dbc4e599-d4b8-4b7d-8294-9597dde93654}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{38be9ebf-276f-47be-a32a-5d87ea9d0188}",
+            "in_index": 0,
+            "out_id": "{de342073-85af-4b39-aaad-54095551107a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{064e46af-4e13-4a1c-b9bc-ba0358379bb3}",
+            "in_index": 0,
+            "out_id": "{dbc4e599-d4b8-4b7d-8294-9597dde93654}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{850fc6ea-b016-4cd1-80d4-7ce4ef15cfd2}",
+            "in_index": 0,
+            "out_id": "{c41c957f-1780-437d-962b-7e87c45a1056}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{226bc8e6-d674-4312-9603-de39371b944d}",
+            "in_index": 0,
+            "out_id": "{4ef76fd1-5590-40ef-a38f-00269d2d7cd6}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{41a4feb9-320f-4c58-9bfa-8de10dc9040f}",
+            "in_index": 0,
+            "out_id": "{b96bcab1-31f3-4354-9b16-2c328e08d558}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{9e4899de-db46-4002-ade7-d18b7f5cb2ac}",
+            "in_index": 0,
+            "out_id": "{6daa2f8f-7196-4040-a719-225ec336106d}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{9cee5f58-b7ac-4785-bb20-6a6d2f44c4f0}",
+            "in_index": 0,
+            "out_id": "{b16eee1f-3363-4bb6-b06e-627e1ba6fa8b}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{b96bcab1-31f3-4354-9b16-2c328e08d558}",
+            "in_index": 0,
+            "out_id": "{b16eee1f-3363-4bb6-b06e-627e1ba6fa8b}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{287fd226-cbff-4859-917d-6c844b3d74ec}",
+            "in_index": 0,
+            "out_id": "{9cee5f58-b7ac-4785-bb20-6a6d2f44c4f0}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{de342073-85af-4b39-aaad-54095551107a}",
+            "in_index": 0,
+            "out_id": "{3828e94e-83c6-4bee-8512-080115f1b82a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{f4e6ad99-6f69-4910-b8f2-ddced9c6f86e}",
+            "in_index": 0,
+            "out_id": "{ff239e3a-9426-41de-a856-6d247098ced4}",
+            "out_index": 1
+        },
+        {
+            "in_id": "{faa6ada4-2264-4c2e-ad61-bf72abcc3eb0}",
+            "in_index": 0,
+            "out_id": "{c41c957f-1780-437d-962b-7e87c45a1056}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{79de17ee-f4ce-4ed7-be43-61a1341e039e}",
+            "in_index": 0,
+            "out_id": "{3828e94e-83c6-4bee-8512-080115f1b82a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{888083d3-9fe1-4c88-8470-8bbfc9524b7f}",
+            "in_index": 0,
+            "out_id": "{c9ee61fa-bd33-4bf3-8a2c-b2b6b9864736}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{ce459654-ee1e-4b42-b7c2-39ad0a0b8f20}",
+            "in_index": 0,
+            "out_id": "{b0be5d95-9e06-4a3c-90a9-166719a2d476}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{52d4b9a9-c9a1-4b5a-8d9b-76d2fad9baca}",
+            "in_index": 0,
+            "out_id": "{79de17ee-f4ce-4ed7-be43-61a1341e039e}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{fd15a20b-aef8-4b98-9237-e5a9f7762a3e}",
+            "in_index": 0,
+            "out_id": "{79de17ee-f4ce-4ed7-be43-61a1341e039e}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{ff239e3a-9426-41de-a856-6d247098ced4}",
+            "in_index": 0,
+            "out_id": "{b96bcab1-31f3-4354-9b16-2c328e08d558}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{190fb208-e0fb-4349-a85b-759ae9712f50}",
+            "in_index": 0,
+            "out_id": "{97727285-cfe2-4bfb-a348-78181656f158}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{c41c957f-1780-437d-962b-7e87c45a1056}",
+            "in_index": 0,
+            "out_id": "{88f81c45-e0f0-49a2-bccc-9ca43f3a9ae8}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{97727285-cfe2-4bfb-a348-78181656f158}",
+            "in_index": 0,
+            "out_id": "{489d178d-be13-4e46-8fc9-247d014053e5}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{a8fdc78e-ba8a-4e01-9e3a-3562027164c4}",
+            "in_index": 0,
+            "out_id": "{c41c957f-1780-437d-962b-7e87c45a1056}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{ec6b79ce-3037-46a9-8de7-5743a4e77c7f}",
+            "in_index": 0,
+            "out_id": "{c41c957f-1780-437d-962b-7e87c45a1056}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{b8ccdeb0-b9b6-45bd-a2b9-c3de251d9582}",
+            "in_index": 0,
+            "out_id": "{850fc6ea-b016-4cd1-80d4-7ce4ef15cfd2}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{6a83042c-f6f6-4115-a283-af4400683a42}",
+            "in_index": 0,
+            "out_id": "{a8fdc78e-ba8a-4e01-9e3a-3562027164c4}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{89da4ad8-1ee0-4584-82d0-99e533aac632}",
+            "in_index": 0,
+            "out_id": "{6a83042c-f6f6-4115-a283-af4400683a42}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{4cf24bd0-bc57-48b4-9f26-bf76bff7bb4e}",
+            "in_index": 0,
+            "out_id": "{ec6b79ce-3037-46a9-8de7-5743a4e77c7f}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{efe1ed25-b6a5-4fdb-b54e-990f1a66a5a4}",
+            "in_index": 0,
+            "out_id": "{faa6ada4-2264-4c2e-ad61-bf72abcc3eb0}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{ff4b33f1-4ff5-4fb0-8622-1041c6d84049}",
+            "in_index": 0,
+            "out_id": "{b8ccdeb0-b9b6-45bd-a2b9-c3de251d9582}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{04acc9f5-785e-421c-9eff-77a2fcc86e4f}",
+            "in_index": 0,
+            "out_id": "{4cf24bd0-bc57-48b4-9f26-bf76bff7bb4e}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{489d178d-be13-4e46-8fc9-247d014053e5}",
+            "in_index": 0,
+            "out_id": "{83aaab15-eddc-49cd-bae0-50906e633096}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{b0be5d95-9e06-4a3c-90a9-166719a2d476}",
+            "in_index": 0,
+            "out_id": "{ba7ba810-a149-4618-9a07-5778d2a3eae8}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{e2596ebb-a9c3-443d-b152-0711808e4bdb}",
+            "in_index": 0,
+            "out_id": "{52d4b9a9-c9a1-4b5a-8d9b-76d2fad9baca}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{5d848920-d1c7-460c-aac1-6928382848f0}",
+            "in_index": 0,
+            "out_id": "{1feca95e-e29f-44c1-a877-c189e10fe70a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{a0f1b07f-23df-43d5-854d-be76a6a3e89d}",
+            "in_index": 0,
+            "out_id": "{e2596ebb-a9c3-443d-b152-0711808e4bdb}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{8792447e-5abe-478b-9454-68cabdeb4509}",
+            "in_index": 0,
+            "out_id": "{5d848920-d1c7-460c-aac1-6928382848f0}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{6daa2f8f-7196-4040-a719-225ec336106d}",
+            "in_index": 0,
+            "out_id": "{41a4feb9-320f-4c58-9bfa-8de10dc9040f}",
+            "out_index": 1
+        },
+        {
+            "in_id": "{f18abdc6-70b4-475e-89db-9c1a59f118a2}",
+            "in_index": 0,
+            "out_id": "{eba40761-67e4-4a38-a587-c7c35c8c2b1f}",
+            "out_index": 1
+        },
+        {
+            "in_id": "{2162dc81-25c6-4516-a020-2b14681bebe6}",
+            "in_index": 0,
+            "out_id": "{41a4feb9-320f-4c58-9bfa-8de10dc9040f}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{fbcf21e0-55d0-4bf3-a81c-0c6bbfbac46b}",
+            "in_index": 0,
+            "out_id": "{ff239e3a-9426-41de-a856-6d247098ced4}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{e3151d9f-6987-46f7-8f5e-c1e53ae5fb3f}",
+            "in_index": 0,
+            "out_id": "{287fd226-cbff-4859-917d-6c844b3d74ec}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{282bb724-1399-4721-b904-3b94b95d0626}",
+            "in_index": 0,
+            "out_id": "{eba40761-67e4-4a38-a587-c7c35c8c2b1f}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{3828e94e-83c6-4bee-8512-080115f1b82a}",
+            "in_index": 0,
+            "out_id": "{19d30700-d953-4491-800d-ca20dbf45008}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{b16eee1f-3363-4bb6-b06e-627e1ba6fa8b}",
+            "in_index": 0,
+            "out_id": "{2546bee2-013b-47de-bdaa-32a6d2cb46b7}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{f5363286-a958-4d07-a442-9feda2ddd36b}",
+            "in_index": 0,
+            "out_id": "{3828e94e-83c6-4bee-8512-080115f1b82a}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{b41613bd-50d1-4a26-8cc7-006425415d81}",
+            "in_index": 0,
+            "out_id": "{398e81d5-02b0-4b84-b311-c7d7ca586b26}",
+            "out_index": 0
+        },
+        {
+            "in_id": "{cb485b23-cb9c-45c0-89b4-90aedfa653ee}",
+            "in_index": 0,
+            "out_id": "{398e81d5-02b0-4b84-b311-c7d7ca586b26}",
+            "out_index": 1
+        },
+        {
+            "in_id": "{cde33911-1105-48f1-90a5-f625d49c8ece}",
+            "in_index": 0,
+            "out_id": "{de342073-85af-4b39-aaad-54095551107a}",
+            "out_index": 1
+        },
+        {
+            "in_id": "{382db3e4-7291-4533-a351-89fdffeb45d5}",
+            "in_index": 0,
+            "out_id": "{c9ee61fa-bd33-4bf3-8a2c-b2b6b9864736}",
+            "out_index": 1
+        },
+        {
+            "in_id": "{39e4f747-1d34-467c-89fa-6c9ffac04e96}",
+            "in_index": 0,
+            "out_id": "{79de17ee-f4ce-4ed7-be43-61a1341e039e}",
+            "out_index": 1
+        }
+    ],
+    "nodes": [
+        {
+            "id": "{88f81c45-e0f0-49a2-bccc-9ca43f3a9ae8}",
+            "model": {
+                "flow_data_name": "PASS2",
+                "name": "FlowDataGet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1241,
+                "y": 697
+            }
+        },
+        {
+            "id": "{190fb208-e0fb-4349-a85b-759ae9712f50}",
+            "model": {
+                "flow_data_name": "PASS2",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1139,
+                "y": 765
+            }
+        },
+        {
+            "id": "{c00adbad-7618-48ec-a2c9-640f45005e03}",
+            "model": {
+                "name": "ButtonRun"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 102,
+                "y": 238
+            }
+        },
+        {
+            "id": "{c9ee61fa-bd33-4bf3-8a2c-b2b6b9864736}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var obj_name = 'greensunsu'\n\nvar objs = payload.DeepDetect.objects\nvar count = 0 // 1. สร้างตัวแปรสำหรับนับจำนวน เริ่มต้นที่ 0\n\nfor(var i = 0; i < objs.length; i++) {\n  var name = objs[i].name\n  if(name == obj_name) {\n\tcount = count + 1 // 2. ถ้าเจอชื่อตรงกัน ให้บวกเพิ่มทีละ 1\n  }\n}\n\n// 3. ฝากค่าจำนวนไว้ใน payload เพื่อให้กล่องถัดไป (เช่น Debug หรือ Line) เอาไปใช้ได้\n// เวลาเรียกใช้ในกล่องอื่นให้ใช้ msg.payload.count\npayload.count = count \n\n// 4. เงื่อนไข If Else: ถ้าเจอมากกว่า 0 ตัว ให้ไปทาง True\nif (count > 0){\n\tifelse = true\n} else {\n\tifelse = false\n}",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 561,
+                "y": 867
+            }
+        },
+        {
+            "id": "{b41613bd-50d1-4a26-8cc7-006425415d81}",
+            "model": {
+                "height": 104,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 610,
+                    "key": "var objs = payload.DeepDetect.obj_count\nvar len = objs.length\nvar t=0;\n\nfor(var i=0;i<len;i++)\n{\n  if(objs[i].name==\"orangesmall\"){\n  t = t + objs[i].count\n  }\n  \n  label = \"orangesmall\"+t+\"item\"\n}",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 426,
+                        "splt1": 106
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 321
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 646,
+                "y": 1037
+            }
+        },
+        {
+            "id": "{b16eee1f-3363-4bb6-b06e-627e1ba6fa8b}",
+            "model": {
+                "data": {
+                    "curr_tap": 0,
+                    "draw_roi": true,
+                    "enable_tracking": false,
+                    "font_scale": 1.2,
+                    "font_thickness": 2,
+                    "frame_buffer": 5,
+                    "is_roi_polygon": false,
+                    "map_det_cfgs": [
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allbig",
+                            "config_path": "C:/Users/Pakka/Downloads/project/allbig/Train all big"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/all/Train all small"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "callerrorv2",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/cal all v2"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "errorsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/all error small"
+                        }
+                    ],
+                    "max_dist": 150,
+                    "nms": 0.4,
+                    "rect_thickness": 2,
+                    "result_drawing": true,
+                    "roi_h": 50000,
+                    "roi_polygon": {
+                    },
+                    "roi_w": 50000,
+                    "roi_x": 0,
+                    "roi_y": 0,
+                    "show_confidence": true,
+                    "text_drawing": true,
+                    "this_config_name": "callerrorv2",
+                    "thresh": 50,
+                    "txt_offset": 5
+                },
+                "name": "DeepDetect ",
+                "node_enable": true,
+                "obj_colors": {
+                    "array": [
+                    ]
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 493,
+                "y": 289
+            }
+        },
+        {
+            "id": "{f0c5fc02-827f-45fc-98b1-88559462f330}",
+            "model": {
+                "data": {
+                    "auto_gen": {
+                        "blur_max": 9,
+                        "blur_step": 9,
+                        "contrast_max": 1.2,
+                        "contrast_min": 0.2,
+                        "contrast_step": 1,
+                        "fixed_size": false,
+                        "grb_blur": false,
+                        "grb_contrast": true,
+                        "grb_noise": false,
+                        "grb_rotation": true,
+                        "noise_max": 10,
+                        "noise_step": 10,
+                        "rot_max": 180,
+                        "rot_min": -180,
+                        "rot_step": 90
+                    },
+                    "auto_rect": false,
+                    "auto_rect_class": "",
+                    "auto_rect_h": 10,
+                    "auto_rect_w": 10,
+                    "batch_size": 64,
+                    "cmb_model": "V4-tiny",
+                    "dlg_lb_setting": {
+                        "contour_alpha": 0.3,
+                        "contour_bn_thickness": 2,
+                        "crosshair_thickness": 1,
+                        "font_offset": 5,
+                        "font_scale": 1.2,
+                        "font_thickness": 2,
+                        "line_thickness": 2,
+                        "rect_thickness": 2
+                    },
+                    "epochs": 10000,
+                    "export_crop": {
+                        "exp_constant": false,
+                        "exp_scale": true,
+                        "exp_scale_h": 1,
+                        "exp_scale_w": 1,
+                        "expand_height": 0,
+                        "expand_width": 0,
+                        "jpg": true,
+                        "png": false,
+                        "same_folder": true,
+                        "square_padding": true,
+                        "square_size": 608,
+                        "tmp_dir": "C:/Users/Pakka"
+                    },
+                    "grb_auto_gen": true,
+                    "gt_path": "C:/Users/Pakka/Downloads/project/all/all.gt",
+                    "is_override": true,
+                    "lr0": 0.01,
+                    "lrf": 0.01,
+                    "net_size": "416",
+                    "path_gen": "C:/Users/Pakka/Downloads/project/all",
+                    "prj_path": "C:/Users/Pakka/Downloads/project/all",
+                    "python_path": "",
+                    "sub_division": 8,
+                    "use_other_path_gen": false,
+                    "use_prebuilt_wg": false,
+                    "wg_1": "Default",
+                    "wg_2": "Default"
+                },
+                "name": "DeepTrain",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "small",
+                    "show": true
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 119,
+                "y": 1190
+            }
+        },
+        {
+            "id": "{f5363286-a958-4d07-a442-9feda2ddd36b}",
+            "model": {
+                "height": 140,
+                "name": "Debug",
+                "output_h": 0,
+                "output_v": 0,
+                "page_index": 2,
+                "payload_h": 0,
+                "payload_v": 0,
+                "width": 225
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 561,
+                "y": 459
+            }
+        },
+        {
+            "id": "{41a4feb9-320f-4c58-9bfa-8de10dc9040f}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'ERRORORANGEs'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": true,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 748,
+                "y": 34
+            }
+        },
+        {
+            "id": "{2546bee2-013b-47de-bdaa-32a6d2cb46b7}",
+            "model": {
+                "data": {
+                },
+                "name": "WebCam ",
+                "node_enable": true,
+                "setting": {
+                    "webcamUUID": "F46-CC4"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 289,
+                "y": 272
+            }
+        },
+        {
+            "id": "{f18abdc6-70b4-475e-89db-9c1a59f118a2}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 952,
+                "y": 289
+            }
+        },
+        {
+            "id": "{850fc6ea-b016-4cd1-80d4-7ce4ef15cfd2}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'SunsuShineBIG'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1598,
+                "y": 578
+            }
+        },
+        {
+            "id": "{a8fdc78e-ba8a-4e01-9e3a-3562027164c4}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 426,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'OrangeBig'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 335,
+                        "splt1": 84
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1615,
+                "y": 680
+            }
+        },
+        {
+            "id": "{dbc4e599-d4b8-4b7d-8294-9597dde93654}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var obj_name = 'person'\n\nvar objs = payload.DeepDetect.objects\nvar is_found = false\n\nfor(var i = 0; i < objs.length; i++) {\n  var name = objs[i].name\n  if(name == obj_name) {\n\tis_found = true\n  }\n}\n\nifelse = is_found",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 884,
+                "y": 1309
+            }
+        },
+        {
+            "id": "{535e3fc2-e352-4670-b940-4f7dd375e229}",
+            "model": {
+                "flow_data_name": "PASS1",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1122,
+                "y": 306
+            }
+        },
+        {
+            "id": "{03d26ef1-8ceb-487b-bffc-30088f403e96}",
+            "model": {
+                "data": {
+                    "curr_tap": 0,
+                    "draw_roi": true,
+                    "enable_tracking": true,
+                    "font_scale": 1.2,
+                    "font_thickness": 2,
+                    "frame_buffer": 5,
+                    "is_roi_polygon": false,
+                    "map_det_cfgs": [
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allbig",
+                            "config_path": "C:/Users/Pakka/Downloads/project/allbig/Train all big"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/all/Train all small"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "callerrorv2",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/cal all v2"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "errorsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/all error small"
+                        }
+                    ],
+                    "max_dist": 150,
+                    "nms": 0.4,
+                    "rect_thickness": 2,
+                    "result_drawing": true,
+                    "roi_h": 50000,
+                    "roi_polygon": {
+                    },
+                    "roi_w": 50000,
+                    "roi_x": 0,
+                    "roi_y": 0,
+                    "show_confidence": true,
+                    "text_drawing": true,
+                    "this_config_name": "",
+                    "thresh": 50,
+                    "txt_offset": 5
+                },
+                "name": "DeepDetect ",
+                "node_enable": true,
+                "obj_colors": {
+                    "array": [
+                    ]
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 731,
+                "y": 1309
+            }
+        },
+        {
+            "id": "{19d30700-d953-4491-800d-ca20dbf45008}",
+            "model": {
+                "flow_data_name": "PASS1",
+                "name": "FlowDataGet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 119,
+                "y": 697
+            }
+        },
+        {
+            "id": "{3828e94e-83c6-4bee-8512-080115f1b82a}",
+            "model": {
+                "data": {
+                    "curr_tap": 0,
+                    "draw_roi": true,
+                    "enable_tracking": false,
+                    "font_scale": 1.2,
+                    "font_thickness": 2,
+                    "frame_buffer": 5,
+                    "is_roi_polygon": false,
+                    "map_det_cfgs": [
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allbig",
+                            "config_path": "C:/Users/Pakka/Downloads/project/allbig/Train all big"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/all/Train all small"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "callerrorv2",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/cal all v2"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "errorsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/all error small"
+                        }
+                    ],
+                    "max_dist": 150,
+                    "nms": 0.4,
+                    "rect_thickness": 2,
+                    "result_drawing": true,
+                    "roi_h": 50000,
+                    "roi_polygon": {
+                    },
+                    "roi_w": 50000,
+                    "roi_x": 0,
+                    "roi_y": 0,
+                    "show_confidence": true,
+                    "text_drawing": true,
+                    "this_config_name": "allsmall",
+                    "thresh": 50,
+                    "txt_offset": 5
+                },
+                "name": "DeepDetect ",
+                "node_enable": true,
+                "obj_colors": {
+                    "array": [
+                    ]
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 391,
+                "y": 765
+            }
+        },
+        {
+            "id": "{398e81d5-02b0-4b84-b311-c7d7ca586b26}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 567,
+                    "js_code": "var obj_name = 'orangesmall'\n\nvar objs = payload.DeepDetect.objects\nvar count = 0 // 1. สร้างตัวแปรสำหรับนับจำนวน เริ่มต้นที่ 0\n\nfor(var i = 0; i < objs.length; i++) {\n  var name = objs[i].name\n  if(name == obj_name) {\n\tcount = count + 1 // 2. ถ้าเจอชื่อตรงกัน ให้บวกเพิ่มทีละ 1\n  }\n}\n\n// 3. ฝากค่าจำนวนไว้ใน payload เพื่อให้กล่องถัดไป (เช่น Debug หรือ Line) เอาไปใช้ได้\n// เวลาเรียกใช้ในกล่องอื่นให้ใช้ msg.payload.count\npayload.count = count \n\n// 4. เงื่อนไข If Else: ถ้าเจอมากกว่า 0 ตัว ให้ไปทาง True\nif (count > 0){\n\tifelse = true\n} else {\n\tifelse = false\n}",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 560,
+                        "splt1": 0
+                    },
+                    "width": 515
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 561,
+                "y": 697
+            }
+        },
+        {
+            "id": "{ff239e3a-9426-41de-a856-6d247098ced4}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'SmallPurpleError'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": true,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 748,
+                "y": 153
+            }
+        },
+        {
+            "id": "{b22132b9-d11a-4cc6-b883-bba1b1a6d3ae}",
+            "model": {
+                "data": {
+                    "augmen": {
+                    },
+                    "batch": 64,
+                    "continue_custom": false,
+                    "continue_defalut": true,
+                    "continue_train": false,
+                    "custom_wg": "",
+                    "gen_jpg": true,
+                    "gen_path": "",
+                    "gen_png": false,
+                    "gen_size": 640,
+                    "keep_aspect_ratio": true,
+                    "model": "darknet19",
+                    "net_size": "256",
+                    "prj_path": "",
+                    "subdivisions": 8,
+                    "unknown_classes": 0,
+                    "use_augmen": true,
+                    "use_class_balancing": true,
+                    "use_random_class": false
+                },
+                "name": "ClassifTrain",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 187,
+                "y": 850
+            }
+        },
+        {
+            "id": "{faa6ada4-2264-4c2e-ad61-bf72abcc3eb0}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'BigGreen'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1598,
+                "y": 765
+            }
+        },
+        {
+            "id": "{e3151d9f-6987-46f7-8f5e-c1e53ae5fb3f}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        }
+                    }
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 969,
+                "y": -187
+            }
+        },
+        {
+            "id": "{9cf55d41-e558-48e6-b441-01f9abcb5f22}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 697,
+                "y": 680
+            }
+        },
+        {
+            "id": "{6b17fbdb-21b4-46ca-8c5e-4fa56997168b}",
+            "model": {
+                "flow_data_name": "PASS2",
+                "name": "FlowDataGet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 238,
+                "y": 1258
+            }
+        },
+        {
+            "id": "{8792447e-5abe-478b-9454-68cabdeb4509}",
+            "model": {
+                "flow_data_name": "PASS2",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1139,
+                "y": 680
+            }
+        },
+        {
+            "id": "{d0c93673-49a4-420c-9c0a-22096b7a4ccc}",
+            "model": {
+                "data": {
+                    "curr_tap": 0,
+                    "draw_roi": true,
+                    "enable_tracking": false,
+                    "font_scale": 1.2,
+                    "font_thickness": 2,
+                    "frame_buffer": 5,
+                    "is_roi_polygon": false,
+                    "map_det_cfgs": [
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allbig",
+                            "config_path": "C:/Users/Pakka/Downloads/project/allbig/Train all big"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/all/Train all small"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "callerrorv2",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/cal all v2"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "errorsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/all error small"
+                        }
+                    ],
+                    "max_dist": 150,
+                    "nms": 0.4,
+                    "rect_thickness": 2,
+                    "result_drawing": true,
+                    "roi_h": 50000,
+                    "roi_polygon": {
+                    },
+                    "roi_w": 50000,
+                    "roi_x": 0,
+                    "roi_y": 0,
+                    "show_confidence": true,
+                    "text_drawing": true,
+                    "this_config_name": "",
+                    "thresh": 50,
+                    "txt_offset": 5
+                },
+                "name": "DeepDetect ",
+                "node_enable": true,
+                "obj_colors": {
+                    "array": [
+                    ]
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 391,
+                "y": 1275
+            }
+        },
+        {
+            "id": "{4ef76fd1-5590-40ef-a38f-00269d2d7cd6}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 969,
+                "y": 187
+            }
+        },
+        {
+            "id": "{616b3eae-06f3-4dae-93f5-271d3a558cf1}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "var objs = payload.DeepDetect.obj_count\nvar len = objs.length\nvar t=0;\n\nfor(var i=0;i<len;i++)\n{\n  if(objs[i].name==\"bad_lettuce\"){\n  t = t + objs[i].count\n  }\n  if(objs[i].name==\"good_lettuce\"){\n  t = t + objs[i].count\n  }\n  label = \"พบผักกาดทั้งหมด จำนวน\"+t+\"ชิ้น\"\n}",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": true,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1037,
+                "y": 1309
+            }
+        },
+        {
+            "id": "{287fd226-cbff-4859-917d-6c844b3d74ec}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'greenerror'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": true,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 748,
+                "y": 238
+            }
+        },
+        {
+            "id": "{d2b772ce-1d53-473b-bce8-807e16034292}",
+            "model": {
+                "data": {
+                    "auto_gen": {
+                        "blur_max": 9,
+                        "blur_step": 9,
+                        "contrast_max": 1.2,
+                        "contrast_min": 0.2,
+                        "contrast_step": 1,
+                        "fixed_size": false,
+                        "grb_blur": false,
+                        "grb_contrast": true,
+                        "grb_noise": false,
+                        "grb_rotation": true,
+                        "noise_max": 10,
+                        "noise_step": 10,
+                        "rot_max": 180,
+                        "rot_min": -180,
+                        "rot_step": 90
+                    },
+                    "auto_rect": false,
+                    "auto_rect_class": "",
+                    "auto_rect_h": 10,
+                    "auto_rect_w": 10,
+                    "batch_size": 64,
+                    "cmb_model": "V4-tiny",
+                    "dlg_lb_setting": {
+                        "contour_alpha": 0.3,
+                        "contour_bn_thickness": 2,
+                        "crosshair_thickness": 1,
+                        "font_offset": 5,
+                        "font_scale": 1.2,
+                        "font_thickness": 2,
+                        "line_thickness": 2,
+                        "rect_thickness": 2
+                    },
+                    "epochs": 10000,
+                    "export_crop": {
+                        "exp_constant": false,
+                        "exp_scale": true,
+                        "exp_scale_h": 1,
+                        "exp_scale_w": 1,
+                        "expand_height": 0,
+                        "expand_width": 0,
+                        "jpg": true,
+                        "png": false,
+                        "same_folder": true,
+                        "square_padding": true,
+                        "square_size": 608,
+                        "tmp_dir": "C:/Users/Pakka"
+                    },
+                    "grb_auto_gen": true,
+                    "gt_path": "C:/Users/Pakka/Downloads/project/allbig/allbig.gt",
+                    "is_override": true,
+                    "lr0": 0.01,
+                    "lrf": 0.01,
+                    "net_size": "416",
+                    "path_gen": "C:/Users/Pakka/Downloads/project/allbig",
+                    "prj_path": "C:/Users/Pakka/Downloads/project/allbig",
+                    "python_path": "",
+                    "sub_division": 8,
+                    "use_other_path_gen": false,
+                    "use_prebuilt_wg": false,
+                    "wg_1": "Default",
+                    "wg_2": "Default"
+                },
+                "name": "DeepTrain",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "big",
+                    "show": true
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 85,
+                "y": 1326
+            }
+        },
+        {
+            "id": "{8f84deec-2e35-41d9-b9e0-e6a0009711a5}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 561,
+                "y": 1258
+            }
+        },
+        {
+            "id": "{6a83042c-f6f6-4115-a283-af4400683a42}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1819,
+                "y": 748
+            }
+        },
+        {
+            "id": "{efe1ed25-b6a5-4fdb-b54e-990f1a66a5a4}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1768,
+                "y": 833
+            }
+        },
+        {
+            "id": "{0d348e02-6608-419a-b3eb-445ca9015e7d}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "js_code": "ifelse = ( payload.a == 0 )",
+                    "widget_state": {
+                    }
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 527,
+                "y": 1394
+            }
+        },
+        {
+            "id": "{064e46af-4e13-4a1c-b9bc-ba0358379bb3}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 884,
+                "y": 1445
+            }
+        },
+        {
+            "id": "{ff4b33f1-4ff5-4fb0-8622-1041c6d84049}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "label = \"PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 2023,
+                "y": 612
+            }
+        },
+        {
+            "id": "{226bc8e6-d674-4312-9603-de39371b944d}",
+            "model": {
+                "flow_data_name": "PASS1",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1139,
+                "y": 204
+            }
+        },
+        {
+            "id": "{da6c1876-b5f9-4106-b5b6-8a5552769d2d}",
+            "model": {
+                "delay_time": 1000,
+                "name": "Delay",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1020,
+                "y": 1462
+            }
+        },
+        {
+            "id": "{6c5b318b-cedc-4d8f-be8e-85252f9106bc}",
+            "model": {
+                "flow_data_name": "PASS3",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 663,
+                "y": 1445
+            }
+        },
+        {
+            "id": "{c41c957f-1780-437d-962b-7e87c45a1056}",
+            "model": {
+                "data": {
+                    "curr_tap": 0,
+                    "draw_roi": true,
+                    "enable_tracking": false,
+                    "font_scale": 1.2,
+                    "font_thickness": 2,
+                    "frame_buffer": 5,
+                    "is_roi_polygon": false,
+                    "map_det_cfgs": [
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allbig",
+                            "config_path": "C:/Users/Pakka/Downloads/project/allbig/Train all big"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "allsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/all/Train all small"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "callerrorv2",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/cal all v2"
+                        },
+                        {
+                            "backend_name": "CUDA",
+                            "config_name": "errorsmall",
+                            "config_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/all error small"
+                        }
+                    ],
+                    "max_dist": 150,
+                    "nms": 0.4,
+                    "rect_thickness": 2,
+                    "result_drawing": true,
+                    "roi_h": 50000,
+                    "roi_polygon": {
+                    },
+                    "roi_w": 50000,
+                    "roi_x": 0,
+                    "roi_y": 0,
+                    "show_confidence": true,
+                    "text_drawing": true,
+                    "this_config_name": "allbig",
+                    "thresh": 50,
+                    "txt_offset": 5
+                },
+                "name": "DeepDetect ",
+                "node_enable": true,
+                "obj_colors": {
+                    "array": [
+                    ]
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1377,
+                "y": 646
+            }
+        },
+        {
+            "id": "{83aaab15-eddc-49cd-bae0-50906e633096}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 731,
+                "y": 765
+            }
+        },
+        {
+            "id": "{eba40761-67e4-4a38-a587-c7c35c8c2b1f}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'person'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": true,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 748,
+                "y": 323
+            }
+        },
+        {
+            "id": "{b96bcab1-31f3-4354-9b16-2c328e08d558}",
+            "model": {
+                "delay_time": 1000,
+                "name": "Delay",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 612,
+                "y": 51
+            }
+        },
+        {
+            "id": "{9cee5f58-b7ac-4785-bb20-6a6d2f44c4f0}",
+            "model": {
+                "delay_time": 1000,
+                "name": "Delay",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 612,
+                "y": 255
+            }
+        },
+        {
+            "id": "{52d4b9a9-c9a1-4b5a-8d9b-76d2fad9baca}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 731,
+                "y": 935
+            }
+        },
+        {
+            "id": "{f4e6ad99-6f69-4910-b8f2-ddced9c6f86e}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 986,
+                "y": 85
+            }
+        },
+        {
+            "id": "{6daa2f8f-7196-4040-a719-225ec336106d}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 969,
+                "y": 0
+            }
+        },
+        {
+            "id": "{c54300a8-c2a0-4e9b-b0f6-2bdf0b40142b}",
+            "model": {
+                "flow_data_name": "PASS1",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1156,
+                "y": 85
+            }
+        },
+        {
+            "id": "{9e4899de-db46-4002-ade7-d18b7f5cb2ac}",
+            "model": {
+                "flow_data_name": "PASS1",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1139,
+                "y": 0
+            }
+        },
+        {
+            "id": "{4cf24bd0-bc57-48b4-9f26-bf76bff7bb4e}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1717,
+                "y": 918
+            }
+        },
+        {
+            "id": "{89da4ad8-1ee0-4584-82d0-99e533aac632}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "label = \"PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 2040,
+                "y": 731
+            }
+        },
+        {
+            "id": "{de342073-85af-4b39-aaad-54095551107a}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var obj_name = 'redSquid'\n\nvar objs = payload.DeepDetect.objects\nvar count = 0 // 1. สร้างตัวแปรสำหรับนับจำนวน เริ่มต้นที่ 0\n\nfor(var i = 0; i < objs.length; i++) {\n  var name = objs[i].name\n  if(name == obj_name) {\n\tcount = count + 1 // 2. ถ้าเจอชื่อตรงกัน ให้บวกเพิ่มทีละ 1\n  }\n}\n\n// 3. ฝากค่าจำนวนไว้ใน payload เพื่อให้กล่องถัดไป (เช่น Debug หรือ Line) เอาไปใช้ได้\n// เวลาเรียกใช้ในกล่องอื่นให้ใช้ msg.payload.count\npayload.count = count \n\n// 4. เงื่อนไข If Else: ถ้าเจอมากกว่า 0 ตัว ให้ไปทาง True\nif (count > 0){\n\tifelse = true\n} else {\n\tifelse = false\n}",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 544,
+                "y": 782
+            }
+        },
+        {
+            "id": "{38be9ebf-276f-47be-a32a-5d87ea9d0188}",
+            "model": {
+                "height": 104,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "var objs = payload.DeepDetect.obj_count\nvar len = objs.length\nvar t=0;\n\nfor(var i=0;i<len;i++)\n{\n  if(objs[i].name==\"redSquid\"){\n  t = t + objs[i].count\n  }\n  \n  label = \"redSquid\"+t+\"item\"\n}",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 321
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1020,
+                "y": 1037
+            }
+        },
+        {
+            "id": "{79de17ee-f4ce-4ed7-be43-61a1341e039e}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 742,
+                    "js_code": "var obj_name = 'SmallPurple'\n\nvar objs = payload.DeepDetect.objects\nvar count = 0 // 1. สร้างตัวแปรสำหรับนับจำนวน เริ่มต้นที่ 0\n\nfor(var i = 0; i < objs.length; i++) {\n  var name = objs[i].name\n  if(name == obj_name) {\n\tcount = count + 1 // 2. ถ้าเจอชื่อตรงกัน ให้บวกเพิ่มทีละ 1\n  }\n}\n\n// 3. ฝากค่าจำนวนไว้ใน payload เพื่อให้กล่องถัดไป (เช่น Debug หรือ Line) เอาไปใช้ได้\n// เวลาเรียกใช้ในกล่องอื่นให้ใช้ msg.payload.count\npayload.count = count \n\n// 4. เงื่อนไข If Else: ถ้าเจอมากกว่า 0 ตัว ให้ไปทาง True\nif (count > 0){\n\tifelse = true\n} else {\n\tifelse = false\n}",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 587,
+                        "splt1": 148
+                    },
+                    "width": 488
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 561,
+                "y": 952
+            }
+        },
+        {
+            "id": "{888083d3-9fe1-4c88-8470-8bbfc9524b7f}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 731,
+                "y": 850
+            }
+        },
+        {
+            "id": "{ce459654-ee1e-4b42-b7c2-39ad0a0b8f20}",
+            "model": {
+                "flow_data_name": "PASS2",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1139,
+                "y": 833
+            }
+        },
+        {
+            "id": "{382db3e4-7291-4533-a351-89fdffeb45d5}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        }
+                    }
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1598,
+                "y": 1173
+            }
+        },
+        {
+            "id": "{5a1499a4-7e59-45f5-bd18-6228e693f488}",
+            "model": {
+                "flow_data_name": "PASS2",
+                "name": "FlowDataSet"
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1139,
+                "y": 918
+            }
+        },
+        {
+            "id": "{20a8682d-f0cd-41cd-b328-87f2fd352021}",
+            "model": {
+                "height": 104,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 680,
+                    "key": "var objs = payload.DeepDetect.obj_count\nvar len = objs.length\nvar t=0;\n\nfor(var i=0;i<len;i++)\n{\n  if(objs[i].name==\"greensunsu\"){\n  t = t + objs[i].count\n  }\n  \n  label = \"greensunsu\"+t+\"item\"\n}",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 482,
+                        "splt1": 120
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 321
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1394,
+                "y": 1037
+            }
+        },
+        {
+            "id": "{fd15a20b-aef8-4b98-9237-e5a9f7762a3e}",
+            "model": {
+                "height": 104,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "var objs = payload.DeepDetect.obj_count\nvar len = objs.length\nvar t=0;\n\nfor(var i=0;i<len;i++)\n{\n  if(objs[i].name==\"SmallPurple\"){\n  t = t + objs[i].count\n  }\n  \n  label = \"SmallPurple\"+t+\"item\"\n}",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 321
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1802,
+                "y": 1020
+            }
+        },
+        {
+            "id": "{ec6b79ce-3037-46a9-8de7-5743a4e77c7f}",
+            "model": {
+                "data": {
+                    "console": "",
+                    "height": 430,
+                    "js_code": "var objs = payload.DeepDetect.objects;\nvar len = objs.length;\nvar found = false; // 1. กำหนดค่าเริ่มต้นเป็น 'false' (ไม่พบ)\n\nfor(var i = 0; i < len; i++) {\n\tif(objs[i].name == 'Red-Octopus'){ \n\t\tfound = true; // 2. ถ้าเจอ 'person' ให้เปลี่ยนค่าเป็น 'true'\n\t\tbreak;\n\t}\n}\n\n// 3. กำหนดผลลัพธ์\nifelse = found; \n// 4. บรรทัดนี้ผิด ไม่ต้องมี: else = notfound;",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 338,
+                        "splt1": 85
+                    },
+                    "width": 550
+                },
+                "name": "IfElse",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1564,
+                "y": 884
+            }
+        },
+        {
+            "id": "{b8ccdeb0-b9b6-45bd-a2b9-c3de251d9582}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1802,
+                "y": 612
+            }
+        },
+        {
+            "id": "{9fafbd42-dd85-484f-bb5b-863f27bb1b45}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "label = \"PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 2040,
+                "y": 833
+            }
+        },
+        {
+            "id": "{04acc9f5-785e-421c-9eff-77a2fcc86e4f}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "label = \"PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 2040,
+                "y": 935
+            }
+        },
+        {
+            "id": "{5d848920-d1c7-460c-aac1-6928382848f0}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Alert:100,Alert:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 969,
+                "y": 629
+            }
+        },
+        {
+            "id": "{84a9c93e-7225-4545-9867-809e7c59743b}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 1000,
+                    "do": "Alert:100,Alert:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1071,
+                "y": 510
+            }
+        },
+        {
+            "id": "{1feca95e-e29f-44c1-a877-c189e10fe70a}",
+            "model": {
+                "delay_time": 1000,
+                "name": "Delay",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 850,
+                "y": 646
+            }
+        },
+        {
+            "id": "{489d178d-be13-4e46-8fc9-247d014053e5}",
+            "model": {
+                "delay_time": 1000,
+                "name": "Delay",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 867,
+                "y": 765
+            }
+        },
+        {
+            "id": "{ba7ba810-a149-4618-9a07-5778d2a3eae8}",
+            "model": {
+                "delay_time": 1000,
+                "name": "Delay",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 884,
+                "y": 867
+            }
+        },
+        {
+            "id": "{e2596ebb-a9c3-443d-b152-0711808e4bdb}",
+            "model": {
+                "delay_time": 1000,
+                "name": "Delay",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 867,
+                "y": 952
+            }
+        },
+        {
+            "id": "{97727285-cfe2-4bfb-a348-78181656f158}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Alert:100,Alert:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1003,
+                "y": 731
+            }
+        },
+        {
+            "id": "{b0be5d95-9e06-4a3c-90a9-166719a2d476}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Alert:100,Alert:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1003,
+                "y": 850
+            }
+        },
+        {
+            "id": "{a0f1b07f-23df-43d5-854d-be76a6a3e89d}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Alert:100,Alert:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1003,
+                "y": 952
+            }
+        },
+        {
+            "id": "{cbb8ff77-a66e-4fd9-933c-3419b288396a}",
+            "model": {
+                "name": "WriteOutput",
+                "node_enable": true,
+                "write_do": {
+                    "delay_ms": 100,
+                    "do": "Light1:1,Light1:0,"
+                }
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": -153,
+                "y": 1224
+            }
+        },
+        {
+            "id": "{2162dc81-25c6-4516-a020-2b14681bebe6}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "height": 430,
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        },
+                        "splt0": 282,
+                        "splt1": 70
+                    },
+                    "width": 550
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 595,
+                "y": -187
+            }
+        },
+        {
+            "id": "{fbcf21e0-55d0-4bf3-a81c-0c6bbfbac46b}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        }
+                    }
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 782,
+                "y": -187
+            }
+        },
+        {
+            "id": "{282bb724-1399-4721-b904-3b94b95d0626}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        }
+                    }
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1156,
+                "y": -187
+            }
+        },
+        {
+            "id": "{cb485b23-cb9c-45c0-89b4-90aedfa653ee}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        }
+                    }
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 884,
+                "y": 1156
+            }
+        },
+        {
+            "id": "{cde33911-1105-48f1-90a5-f625d49c8ece}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        }
+                    }
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 1224,
+                "y": 1156
+            }
+        },
+        {
+            "id": "{39e4f747-1d34-467c-89fa-6c9ffac04e96}",
+            "model": {
+                "height": 91,
+                "label": {
+                    "bgColor": "#a5dcff",
+                    "bold": false,
+                    "console": "",
+                    "font": "Ubuntu",
+                    "key": "label = \"NOT PASS\"",
+                    "size": 12,
+                    "textColor": "#000000",
+                    "widget_state": {
+                        "editor_setting": {
+                            "autoComplete": {
+                                "caseSensitivity": true,
+                                "enable": false,
+                                "threshold": 3
+                            },
+                            "indent": {
+                                "enable": true
+                            },
+                            "theme": "Material Dark",
+                            "whitespace": {
+                                "enable": false,
+                                "size": 2
+                            }
+                        }
+                    }
+                },
+                "name": "Label",
+                "node_enable": true,
+                "width": 104
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 2006,
+                "y": 1156
+            }
+        },
+        {
+            "id": "{2d873c8f-35c6-4d98-88d4-dba0b95ae6f6}",
+            "model": {
+                "data": {
+                    "auto_gen": {
+                        "blur_max": 9,
+                        "blur_step": 9,
+                        "contrast_max": 1.2,
+                        "contrast_min": 0.2,
+                        "contrast_step": 1,
+                        "fixed_size": false,
+                        "grb_blur": false,
+                        "grb_contrast": true,
+                        "grb_noise": false,
+                        "grb_rotation": true,
+                        "noise_max": 10,
+                        "noise_step": 10,
+                        "rot_max": 180,
+                        "rot_min": -180,
+                        "rot_step": 90
+                    },
+                    "auto_rect": false,
+                    "auto_rect_class": "",
+                    "auto_rect_h": 10,
+                    "auto_rect_w": 10,
+                    "batch_size": 64,
+                    "cmb_model": "V4-tiny",
+                    "dlg_lb_setting": {
+                        "contour_alpha": 0.3,
+                        "contour_bn_thickness": 2,
+                        "crosshair_thickness": 1,
+                        "font_offset": 5,
+                        "font_scale": 1.2,
+                        "font_thickness": 2,
+                        "line_thickness": 2,
+                        "rect_thickness": 2
+                    },
+                    "epochs": 10000,
+                    "export_crop": {
+                        "exp_constant": false,
+                        "exp_scale": true,
+                        "exp_scale_h": 1,
+                        "exp_scale_w": 1,
+                        "expand_height": 0,
+                        "expand_width": 0,
+                        "jpg": true,
+                        "png": false,
+                        "same_folder": true,
+                        "square_padding": true,
+                        "square_size": 608,
+                        "tmp_dir": "C:/Users/Pakka"
+                    },
+                    "grb_auto_gen": true,
+                    "gt_path": "C:/Users/Pakka/Downloads/project/error/cal all error small/allerror.gt",
+                    "is_override": true,
+                    "lr0": 0.01,
+                    "lrf": 0.01,
+                    "net_size": "416",
+                    "path_gen": "No path selected",
+                    "prj_path": "C:/Users/Pakka/Downloads/project/error/cal all error small",
+                    "python_path": "",
+                    "sub_division": 8,
+                    "use_other_path_gen": false,
+                    "use_prebuilt_wg": false,
+                    "wg_1": "Default",
+                    "wg_2": "Default"
+                },
+                "name": "DeepTrain",
+                "node_enable": true
+            },
+            "ngo": {
+                "comment": {
+                    "data": "",
+                    "show": false
+                }
+            },
+            "position": {
+                "fix": false,
+                "x": 102,
+                "y": 1020
+            }
+        }
+    ],
+    "scene_data": {
+        "flow_view_fix": false,
+        "flow_view_pos_x": -393.40122027720315,
+        "flow_view_pos_y": -329.1554582297659,
+        "flow_view_zoom_factor": 0.385543289429532,
+        "scene_version": 1
+    }
+}
